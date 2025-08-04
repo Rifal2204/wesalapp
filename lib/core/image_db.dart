@@ -83,4 +83,6 @@ class ImageDB {
       return null;
     }
   }
+
+  static Future getImageBytes(data) async {}
 }

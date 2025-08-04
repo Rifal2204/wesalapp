@@ -154,14 +154,16 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
     if (errorMessage.isNotEmpty) {
       return Scaffold(
-        appBar: AppBar(title: Text('حسابي'),
-         backgroundColor: const Color(0xFFF5F5F5),),
+        appBar: AppBar(
+          title: Text('حسابي'),
+          backgroundColor: const Color(0xFFF5F5F5),
+        ),
         body: Center(child: Text(errorMessage)),
       );
     }
 
     return Scaffold(
-       backgroundColor: const Color.fromARGB(255, 255, 255, 255),
+      backgroundColor: const Color.fromARGB(255, 255, 255, 255),
       appBar: AppBar(
         title: Text('حسابي'),
         centerTitle: true,
@@ -262,7 +264,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             Navigator.push(
                               context,
                               MaterialPageRoute(
-                                builder: (_) => ActivityDetailsScreen(activityId: '', activityData: {},),
+                                builder: (_) => ActivityDetailsScreen(activityId: data['id'],),
                               ),
                             );
                           },

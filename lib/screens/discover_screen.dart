@@ -1460,7 +1460,6 @@ class _DiscoverScreenState extends State<DiscoverScreen> {
               MaterialPageRoute(
                 builder:
                     (_) => ActivityDetailsScreen(
-                      activityData: activityData,
                       activityId: activityId,
                     ),
               ),
@@ -1930,7 +1929,6 @@ class _DiscoverScreenState extends State<DiscoverScreen> {
                 MaterialPageRoute(
                   builder:
                       (_) => ActivityDetailsScreen(
-                        activityData: data,
                         activityId: activityId,
                       ),
                 ),
@@ -2004,7 +2002,6 @@ class _DiscoverScreenState extends State<DiscoverScreen> {
                       MaterialPageRoute(
                         builder:
                             (_) => ActivityDetailsScreen(
-                              activityData: data,
                               activityId: activityId,
                             ),
                       ),
@@ -2102,7 +2099,7 @@ class _DiscoverScreenState extends State<DiscoverScreen> {
                       ),
                     ),
                     child: Text(
-                      'أنظم الآن',
+                      'أنضمام',
                       style: TextStyle(
                         fontSize: isMobile ? 10 : 11,
                         fontWeight: FontWeight.w600,

@@ -43,7 +43,7 @@ class MyApp extends StatelessWidget {
         '/discover': (context) => const DiscoverScreen(), 
         '/activity-details': (context) {
           final activityId = ModalRoute.of(context)!.settings.arguments as String;
-          return ActivityDetailsScreen(activityId: activityId, activityData: {});
+          return ActivityDetailsScreen(activityId: activityId,);
         },
       },
     );

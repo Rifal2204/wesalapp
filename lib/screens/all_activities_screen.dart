@@ -215,7 +215,7 @@ class _AllActivitiesScreenState extends State<AllActivitiesScreen> {
                         MaterialPageRoute(
                           builder:
                               (_) => ActivityDetailsScreen(
-                                activityData: data,
+                              
                                 activityId: docs[index].id,
                               ),
                         ),
